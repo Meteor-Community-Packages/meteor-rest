@@ -14,8 +14,8 @@ Package.describe({
 });
 
 Npm.depends({
-  express: '4.18.2',
-  'body-parser': '1.20.2',
+  express: '4.22.3',
+  'body-parser': '1.20.9',
   'connect-query': '1.0.0',
 });
 

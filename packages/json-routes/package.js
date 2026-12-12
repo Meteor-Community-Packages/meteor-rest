@@ -1,6 +1,6 @@
 Package.describe({
   name: 'communitypackages:json-routes',
-  version: '3.1.0',
+  version: '3.1.1',
 
   // Brief, one-line summary of the package.
   summary: 'The simplest way to define server-side routes that return JSON',
